@@ -1,21 +1,28 @@
 {
   "E:/websites/panorama/src/styles.css": {
-    "file": "assets/styles-DEq7rXFY.css",
+    "file": "assets/styles-DypR226F.css",
     "src": "E:/websites/panorama/src/styles.css"
   },
-  "_PageHero-DjXl51jt.js": {
-    "file": "assets/PageHero-DjXl51jt.js",
+  "_PageHero-CRgyoYH9.js": {
+    "file": "assets/PageHero-CRgyoYH9.js",
     "name": "PageHero",
     "imports": [
-      "_server-CgKU1aiQ.js"
+      "_server-2wN04Kzo.js"
     ]
   },
-  "_SectionTitle-BvLgGBzg.js": {
-    "file": "assets/SectionTitle-BvLgGBzg.js",
+  "_SectionTitle-BZxpcLP_.js": {
+    "file": "assets/SectionTitle-BZxpcLP_.js",
     "name": "SectionTitle",
     "imports": [
-      "_router-B4dKUorL.js",
-      "_server-CgKU1aiQ.js"
+      "_router-Bgcc6Sin.js",
+      "_server-2wN04Kzo.js"
+    ]
+  },
+  "_bed-double-BqGTXyTZ.js": {
+    "file": "assets/bed-double-BqGTXyTZ.js",
+    "name": "bed-double",
+    "imports": [
+      "_router-Bgcc6Sin.js"
     ]
   },
   "_diving-383IzOTO.js": {
@@ -39,12 +46,12 @@
       "assets/room-honeymoon-BJXN_x-y.jpg"
     ]
   },
-  "_router-B4dKUorL.js": {
-    "file": "assets/router-B4dKUorL.js",
+  "_router-Bgcc6Sin.js": {
+    "file": "assets/router-Bgcc6Sin.js",
     "name": "router",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js"
+      "_server-2wN04Kzo.js"
     ],
     "dynamicImports": [
       "src/routes/spa.tsx?tsr-split=component",
@@ -66,32 +73,39 @@
       "assets/dining-B9JyyBiB.jpg",
       "assets/beach-BGMsoGSd.jpg",
       "assets/pool-D7S09x2U.jpg",
-      "assets/styles-DEq7rXFY.css"
+      "assets/styles-DypR226F.css"
     ]
   },
-  "_server-CgKU1aiQ.js": {
-    "file": "assets/server-CgKU1aiQ.js",
+  "_server-2wN04Kzo.js": {
+    "file": "assets/server-2wN04Kzo.js",
     "name": "server",
     "isDynamicEntry": true,
     "dynamicImports": [
       "tanstack-start-manifest:v",
-      "_router-B4dKUorL.js",
+      "_router-Bgcc6Sin.js",
       "src/start.ts",
       "node_modules/@tanstack/start-server-core/dist/esm/empty-plugin-adapters.js"
     ]
   },
-  "_waves-DI9vc5tr.js": {
-    "file": "assets/waves-DI9vc5tr.js",
-    "name": "waves",
+  "_users-B_WkbaMe.js": {
+    "file": "assets/users-B_WkbaMe.js",
+    "name": "users",
     "imports": [
-      "_router-B4dKUorL.js"
+      "_router-Bgcc6Sin.js"
     ]
   },
-  "_worker-entry-DfKkIlt7.js": {
-    "file": "assets/worker-entry-DfKkIlt7.js",
+  "_waves-CTSkk3Cn.js": {
+    "file": "assets/waves-CTSkk3Cn.js",
+    "name": "waves",
+    "imports": [
+      "_router-Bgcc6Sin.js"
+    ]
+  },
+  "_worker-entry-Tl-UK7Px.js": {
+    "file": "assets/worker-entry-Tl-UK7Px.js",
     "name": "worker-entry",
     "dynamicImports": [
-      "_server-CgKU1aiQ.js"
+      "_server-2wN04Kzo.js"
     ]
   },
   "node_modules/@tanstack/start-server-core/dist/esm/empty-plugin-adapters.js": {
@@ -145,131 +159,136 @@
     "src": "src/assets/spa.jpg"
   },
   "src/routes/booking.tsx?tsr-split=component": {
-    "file": "assets/booking-DYjK34Y8.js",
+    "file": "assets/booking-CEXAulIa.js",
     "name": "booking",
     "src": "src/routes/booking.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_PageHero-DjXl51jt.js",
-      "_router-B4dKUorL.js",
+      "_server-2wN04Kzo.js",
+      "_PageHero-CRgyoYH9.js",
+      "_router-Bgcc6Sin.js",
       "_room-honeymoon--KcfzjUx.js",
-      "_room-family-A6ypH9qP.js"
+      "_room-family-A6ypH9qP.js",
+      "_bed-double-BqGTXyTZ.js",
+      "_users-B_WkbaMe.js"
     ]
   },
   "src/routes/contact.tsx?tsr-split=component": {
-    "file": "assets/contact-RIbTu936.js",
+    "file": "assets/contact--Wva2jEC.js",
     "name": "contact",
     "src": "src/routes/contact.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_PageHero-DjXl51jt.js",
-      "_router-B4dKUorL.js"
+      "_server-2wN04Kzo.js",
+      "_PageHero-CRgyoYH9.js",
+      "_router-Bgcc6Sin.js"
     ]
   },
   "src/routes/dining.tsx?tsr-split=component": {
-    "file": "assets/dining-_yQcbKtP.js",
+    "file": "assets/dining-BFYZE-d2.js",
     "name": "dining",
     "src": "src/routes/dining.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_PageHero-DjXl51jt.js",
-      "_router-B4dKUorL.js"
+      "_server-2wN04Kzo.js",
+      "_PageHero-CRgyoYH9.js",
+      "_router-Bgcc6Sin.js"
     ]
   },
   "src/routes/experiences.tsx?tsr-split=component": {
-    "file": "assets/experiences-kxdsppyi.js",
+    "file": "assets/experiences-1nq5d5Mx.js",
     "name": "experiences",
     "src": "src/routes/experiences.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_PageHero-DjXl51jt.js",
-      "_router-B4dKUorL.js",
+      "_server-2wN04Kzo.js",
+      "_PageHero-CRgyoYH9.js",
+      "_router-Bgcc6Sin.js",
       "_diving-383IzOTO.js"
     ]
   },
   "src/routes/gallery.tsx?tsr-split=component": {
-    "file": "assets/gallery-yE0sgazQ.js",
+    "file": "assets/gallery-CFWy1QoJ.js",
     "name": "gallery",
     "src": "src/routes/gallery.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_PageHero-DjXl51jt.js",
-      "_router-B4dKUorL.js",
+      "_server-2wN04Kzo.js",
+      "_PageHero-CRgyoYH9.js",
+      "_router-Bgcc6Sin.js",
       "_room-honeymoon--KcfzjUx.js",
       "_room-family-A6ypH9qP.js",
       "_diving-383IzOTO.js"
     ]
   },
   "src/routes/index.tsx?tsr-split=component": {
-    "file": "assets/index-DgasSQnO.js",
+    "file": "assets/index-DyQ5KFBl.js",
     "name": "index",
     "src": "src/routes/index.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_router-B4dKUorL.js",
+      "_server-2wN04Kzo.js",
+      "_router-Bgcc6Sin.js",
       "_diving-383IzOTO.js",
       "_room-honeymoon--KcfzjUx.js",
       "_room-family-A6ypH9qP.js",
-      "_SectionTitle-BvLgGBzg.js",
-      "_waves-DI9vc5tr.js"
+      "_SectionTitle-BZxpcLP_.js",
+      "_waves-CTSkk3Cn.js",
+      "_users-B_WkbaMe.js",
+      "_bed-double-BqGTXyTZ.js"
     ]
   },
   "src/routes/offers.tsx?tsr-split=component": {
-    "file": "assets/offers-D2f5c6m7.js",
+    "file": "assets/offers-n_ZnMB8z.js",
     "name": "offers",
     "src": "src/routes/offers.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_PageHero-DjXl51jt.js",
-      "_router-B4dKUorL.js",
+      "_server-2wN04Kzo.js",
+      "_PageHero-CRgyoYH9.js",
+      "_router-Bgcc6Sin.js",
       "_room-family-A6ypH9qP.js"
     ]
   },
   "src/routes/rooms.tsx?tsr-split=component": {
-    "file": "assets/rooms-BC7M_rgv.js",
+    "file": "assets/rooms-Cnt8HNnW.js",
     "name": "rooms",
     "src": "src/routes/rooms.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_PageHero-DjXl51jt.js",
-      "_router-B4dKUorL.js",
+      "_server-2wN04Kzo.js",
+      "_router-Bgcc6Sin.js",
+      "_PageHero-CRgyoYH9.js",
       "_room-honeymoon--KcfzjUx.js",
       "_room-family-A6ypH9qP.js",
-      "_waves-DI9vc5tr.js"
+      "_users-B_WkbaMe.js",
+      "_waves-CTSkk3Cn.js"
     ]
   },
   "src/routes/spa.tsx?tsr-split=component": {
-    "file": "assets/spa-CLkgYqli.js",
+    "file": "assets/spa-C_1JEsXm.js",
     "name": "spa",
     "src": "src/routes/spa.tsx?tsr-split=component",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_PageHero-DjXl51jt.js",
-      "_SectionTitle-BvLgGBzg.js",
-      "_router-B4dKUorL.js"
+      "_server-2wN04Kzo.js",
+      "_PageHero-CRgyoYH9.js",
+      "_SectionTitle-BZxpcLP_.js",
+      "_router-Bgcc6Sin.js"
     ]
   },
   "src/start.ts": {
-    "file": "assets/start-C6gtMBsR.js",
+    "file": "assets/start-CPdCFjYX.js",
     "name": "start",
     "src": "src/start.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_server-CgKU1aiQ.js",
-      "_worker-entry-DfKkIlt7.js"
+      "_server-2wN04Kzo.js",
+      "_worker-entry-Tl-UK7Px.js"
     ]
   },
   "tanstack-start-manifest:v": {
-    "file": "assets/_tanstack-start-manifest_v-CQ_lMHZP.js",
+    "file": "assets/_tanstack-start-manifest_v-Cdz_CRnH.js",
     "name": "_tanstack-start-manifest_v",
     "src": "tanstack-start-manifest:v",
     "isDynamicEntry": true
@@ -280,7 +299,7 @@
     "src": "virtual:cloudflare/worker-entry",
     "isEntry": true,
     "imports": [
-      "_worker-entry-DfKkIlt7.js"
+      "_worker-entry-Tl-UK7Px.js"
     ]
   }
 }
